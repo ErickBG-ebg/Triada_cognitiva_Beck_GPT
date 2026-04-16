@@ -1,12 +1,28 @@
-Triada Cognitiva de Beck - Corpus en Español
-Descripción
+# Beck’s Cognitive Triad – Spanish Corpus
 
-Este repositorio contiene un corpus sintético en español basado en la triada cognitiva de Beck, diseñado para modelar pensamientos automáticos positivos y negativos.
+## Description
 
-Uso
+This repository contains a synthetic corpus in Spanish based on Beck’s cognitive triad, designed to model positive and negative automatic thoughts.
 
-Este corpus está destinado a investigación en NLP y modelos cognitivos.
+## Contents:
 
-Autor
+* v2_limpio → Synthetic corpus in Spanish
+* v2_english → Synthetic corpus in English, translated from the Spanish synthetic corpus
+
+## Classes:
+
+* Neutral → Not related to the cognitive triad
+* vp1 → Positive view of the self
+* vp2 → Positive view of the world
+* vp3 → Positive view of the future
+* vn1 → Negative view of the self
+* vn2 → Negative view of the world
+* vn3 → Negative view of the future
+
+## Usage:
+
+This corpus is intended for research in NLP and cognitive modeling.
+
+## Author:
 
 Erick Barrios
