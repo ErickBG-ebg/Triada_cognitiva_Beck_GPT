@@ -25,4 +25,17 @@ This corpus is intended for research in NLP and cognitive modeling.
 
 ## Author:
 
-Erick Barrios
+Erick Barrios González
+Licencia: CC BY 4.0
+
+
+##bibtex
+@misc{Barrios2026,
+  author = {Erick Barrios González},
+  title = {Beck’s Cognitive Triad – Spanish Corpus},
+  year = {2026},
+  publisher = {Nombre de la plataforma donde esté alojado},
+  url = {https://github.com/ErickBG-ebg/Triada_cognitiva_Beck_GPT},
+  note = {Licencia Creative Commons BY 4.0}
+
+  
